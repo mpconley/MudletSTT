@@ -149,3 +149,9 @@ Run `luacheck src spec` before building. These scripts run inside Mudlet, so
 a call to something that does not exist raises nothing until that line
 executes — which in this package means during a live microphone test.
 luacheck catches it in a second instead.
+
+## License
+
+MudletSTT is under the [MIT License](LICENSE). The Speech button's icons are
+based on [Lucide](https://lucide.dev), which has its own
+[ISC license](src/resources/lucide-LICENSE.txt).
